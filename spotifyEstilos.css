@@ -1,0 +1,125 @@
+
+@font-face {
+  font-family: 'veissey';
+  src: url('font/VEISSEY MODERN DEMO.TTF') format('truetype');
+}
+
+@font-face {
+  font-family: 'decay';
+  src: url('font/Decaydence.otf') format('truetype');
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(45deg, #000000, #7406bd);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover; /* para que el gradiente ocupe toda la pantalla sin columnas */
+    font-family: 'veissey', sans-serif;
+}
+
+.contenedor-spotify {
+    width: 100%;
+    max-width: 1000px;
+    margin: 130px auto 0 auto;
+    text-align: center;
+}
+
+#logospotify {
+    width: 30%;
+    max-width: 250px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.contenedor-spotify iframe {
+    width: 100%;
+    height: 800px;
+    border-radius: 12px;
+    border: none;
+}
+
+  nav {
+            font-size: 22px;   /* Tamaño de letra más grande */
+            padding: 0 140px;  
+            position: absolute;
+            width: 524px; /*pocision de la barrra*/
+            height: 80px; /* grosura de la barra*/
+            background:transparent;
+            border-radius: 10px;
+            display: flex ;
+            justify-content: center;
+            align-items: center;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 1vh;
+            z-index: 3;
+
+        }
+        nav a {
+           font-family: 'decay';
+          
+            position: relative;
+            display: inline-block;
+            font-size: 1em;
+            font-weight: 200px;
+            color: #fff;
+            text-decoration: none;
+            padding: 0 23px;
+            z-index: 10;
+           
+            
+        }
+        nav span {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 800px; /* movimiento*/
+            height: 100%;/*grosura de la*/
+            align-items: center;
+            background: linear-gradient(20deg, #0e0018, #2502416b);
+            border-radius: 45px;
+            transition: 0.5s;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+
+  nav a:nth-child(1):hover ~ span {
+    left: 0px;
+    width: 175px;
+
+  }
+
+  nav a:nth-child(2):hover ~ span {
+    left: 170px;
+    width: 140px;
+  }
+
+  nav a:nth-child(3):hover ~ span {
+    left: 310px;
+    width: 140px;
+  }
+
+  nav a:nth-child(4):hover ~ span {
+    left: 455px;
+    width: 180px;
+  }
+
+  nav a:nth-child(5):hover ~ span {
+    left: 655px;
+    width: 160px;
+  }
+
+    .main-content {
+            position: fixed;
+            display: flex;
+          top: 50%;
+            flex-grow: 1px;
+            padding: 0px;
+            gap: 0px;
+            top: 650px;
+            left: 1700px;
+            z-index: 5;
+        }
